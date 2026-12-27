@@ -715,6 +715,10 @@ class HDBLRoundTypeHandler : StaticEventHandler {
     }
 
     override void NetworkProcess(ConsoleEvent e) {
+
+        // If the event name indicates an event we can't handle, quit.
+        if (e.name.makeUpper().left(5) != "HDBL_") return;
+
         Array<string> splitNames;
         e.name.split(splitNames, ":");
 
