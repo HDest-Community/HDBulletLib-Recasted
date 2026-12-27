@@ -1290,16 +1290,16 @@ Sprite "ELLSE5", 3, 4
 
 Sprite "FLARA0", 3, 10
 {
-	XScale 0.500
-	YScale 0.600
+	/* XScale 0.500 */
+	YScale 1.200
 	Offset 1, 10
 	Patch "FLARA0", 0, 0
 }
 
 Sprite "FLA4A0", 15, 10
 {
-	XScale 0.500
-	YScale 0.600
+	/* XScale 0.500 */
+	YScale 1.200
 	Offset 7, 10
 	Patch "FLA4A0", 0, 0
 }
