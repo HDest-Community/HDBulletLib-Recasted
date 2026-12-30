@@ -98,7 +98,7 @@ class HD8mBoxPickup:HDUPK{
 
 // Mimicing the ZM66 Dropped Round, albeit generic and for 8.28mm. - [Tavi]
 // Originally in HD_UACBattleRifle, renamed to prevent conflict.
-class 828DroppedRound : HDDebris
+class HD_828DroppedRound : HDDebris
 {
 	Default
 	{
