@@ -23,7 +23,7 @@ OptionMenu "HDBulletLibMenu"
 	StaticText ""
 	Submenu "Advanced Options", "AdvancedHDBulletLibMenu", 0, 1
 	StaticText ""
-	Option "Casings as pickups:", "hdb_nocasingpickup", "OnOff"
+	Option "Casings as pickups:", "hdb_casing_allowpickup", "OnOff"
 	StaticText ""
 	StaticText "Created by Peppergrinder Team", "purple"
 	Option "$TAG_12SLUG", "hdb_enable_12gslug", "OnOff"
@@ -92,7 +92,7 @@ OptionMenu "AdvancedHDBulletLibMenu"
 	StaticText ""
 	Submenu "Simple Options", "HDBulletLibMenu", 0, 1
 	StaticText ""
-	Option "Casings as pickups:", "hdb_nocasingpickup", "OnOff"
+	Option "Casings as pickups:", "hdb_casing_allowpickup", "OnOff"
 	StaticText ""
 	StaticText "Created by Peppergrinder Team", "purple"
 	LabeledSubmenu "$TAG_12SLUG", "hdb_enable_12gslug", "12GaugeSlugs", 1

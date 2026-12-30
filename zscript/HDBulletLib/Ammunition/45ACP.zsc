@@ -38,9 +38,9 @@ class HDSpent45ACPb : HDUPK
 		hdupk.pickuptype "HD45ACPBrass";
 		hdupk.pickupmessage "$PICKUP_45ACPCASING";
 	}
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 	states{
 	spawn:

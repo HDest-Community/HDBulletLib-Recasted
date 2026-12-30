@@ -40,9 +40,9 @@ class HDSpent50AMb:HDUPK{
 		xscale 0.7;yscale 0.7;
 		maxstepheight 0.6;
 	}
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 	override void postbeginplay(){
 		super.postbeginplay();

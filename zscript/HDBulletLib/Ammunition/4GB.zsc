@@ -76,9 +76,9 @@ class HDSpent4GBb : HDUPK {
 		if (Wads.CheckNumForName("id", 0) == -1) A_SetTranslation("Free4GB");
 	}
 
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 
 	states {

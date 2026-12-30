@@ -17,9 +17,9 @@ class HDSpentNDMb:HDUPK{
 		maxstepheight 0.6;
 		Translation "128:167=#[91,168,244]";
 	}
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 	states{
 	spawn:

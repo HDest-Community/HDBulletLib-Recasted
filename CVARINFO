@@ -185,4 +185,4 @@ server bool hdb_enable_belts                = false;
 server bool hdb_enable_8mm                  = false;
 server bool hdb_enable_flechetteshell       = false;
 
-server bool hdb_nocasingpickup = false;
+server bool hdb_casing_allowpickup          = false;

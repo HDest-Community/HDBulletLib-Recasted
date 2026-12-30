@@ -46,9 +46,9 @@ class HDSpent420b:HDUPK{
 		bouncesound "misc/casing3";scale 0.6;
 		maxstepheight 0.6;
 	}
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 	states{
 	spawn:

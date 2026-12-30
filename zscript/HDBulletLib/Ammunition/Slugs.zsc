@@ -89,9 +89,9 @@ class HDSpentSlugb : HDUPK
 		}
 	}
 
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 
 	States

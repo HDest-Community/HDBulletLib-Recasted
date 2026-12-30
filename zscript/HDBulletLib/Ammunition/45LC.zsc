@@ -234,9 +234,9 @@ class HDSpent45LCb:HDUPK
 		xscale 0.75;
 		yscale 1.0;
 	}
-	override void A_HDUPKGive()
+	override bool onGrab(Actor grabber)
 	{
-		if(hdb_nocasingpickup)Super.A_HDUPKGive();
+		return super.onGrab(grabber) && hdb_casing_allowpickup;
 	}
 	states{
 	spawn:

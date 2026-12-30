@@ -52,6 +52,7 @@ TAG_762TOKAREVBRASS="7.62 Tokarev casing";
 TAG_300SAVAGEBRASS=".300 Savage casing";
 TAG_10MMCASING = "10mm Auto casing";
 TAG_3006BRASS=".30-06 casing";
+TAG_4GBCASING = "4 gauge 00 buckshot casing";
 TAG_4GSCASING = "4 gauge saboted slug casing";
 TAG_NDMCASING = "Nail Driver Maximum casing";
 TAG_5MMCASING = "5x12mm Bumblebee Rimfire casing";
@@ -135,6 +136,7 @@ PICKUP_828MMCHUNK = "Picked up some stray 8.28mm rounds.";
 PICKUP_828MMBOX = "Picked up a box of 8.28mm UAC battle rifle rounds.";
 PICKUP_MICROCELL = "You picked up a micro-cell.";
 PICKUP_FLECHETTESHELL = "Picked up a flechette shell.";
+PICKUP_FLECHETTESHELLS = "Picked up some flechette shells.";
 PICKUP_FLECHETTESHELLBOX = "Picked up a box of flechette shells.";
 
 TAG_BELTLINKS="Belt Links";
