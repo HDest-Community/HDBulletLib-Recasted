@@ -96,4 +96,41 @@ class HD8mBoxPickup:HDUPK{
 	}
 }
 
+// Mimicing the ZM66 Dropped Round, albeit generic and for 8.28mm. - [Tavi]
+// Originally in HD_UACBattleRifle, renamed to prevent conflict.
+class 828DroppedRound : HDDebris
+{
+	Default
+	{
+		projectile;
+		+cannotpush 
+		+forcexybillboard 
+		-nogravity 
+		+bounceonactors
+		
+		xscale 0.5;
+		yscale 0.6;
+		height 2;
+		radius 2;
+		
+		damagefunction(0);
+		bouncefactor 0.2;
+		seesound "misc/casing3";
+	}
+
+	States
+	{
+		spawn:
+			RCLS A 2 A_SetAngle(angle+45);
+			wait;
+		death:
+			---- A -1
+			{
+				inventory bl=inventory(spawn("EightMilAmmo",pos));
+				bl.amount=1;bl.angle=angle;
+				destroy();
+			}
+	}
+}
+
 //[nkc] oh wait, mags should be the responsibility of the weapon modders, huh?
